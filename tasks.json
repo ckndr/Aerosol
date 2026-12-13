@@ -6992,7 +6992,287 @@
   "loginHistory": [
     {
       "name": "Bilal",
+      "time": "2026-12-13T21:45:51.331Z"
+    },
+    {
+      "name": "Bilal",
+      "time": "2026-12-10T06:42:58.481Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-11-10T06:11:26.087Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-11-06T07:26:21.372Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-29T05:16:10.186Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-28T04:50:30.112Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-24T04:45:14.574Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-16T07:54:00.184Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-16T07:45:08.860Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-15T06:32:10.382Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-13T11:16:36.721Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-12T12:05:31.808Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-09T05:06:41.260Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-02T10:43:38.433Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-10-01T12:48:49.380Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-10-01T05:42:24.427Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-30T09:51:20.335Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-29T06:12:42.895Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-24T11:49:12.684Z"
+    },
+    {
+      "name": "Saqib",
+      "time": "2026-09-24T10:46:48.243Z"
+    },
+    {
+      "name": "Saqib",
+      "time": "2026-09-24T10:46:48.241Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-24T04:23:00.328Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-22T06:53:15.627Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-22T06:47:41.438Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-22T06:34:41.803Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-19T18:31:15.336Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-17T07:04:57.096Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-17T06:31:47.933Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-17T06:31:06.091Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-17T06:30:15.431Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-17T06:16:59.341Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-15T06:25:36.281Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-14T10:08:31.180Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-14T04:38:22.888Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-12T07:06:49.974Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-12T05:34:35.773Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-11T05:42:59.726Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-03T16:31:30.750Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-09-03T07:36:39.756Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-02T09:43:02.726Z"
+    },
+    {
+      "name": "Saif",
+      "time": "2026-09-02T08:11:07.995Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-09-01T05:03:40.386Z"
+    },
+    {
+      "name": "Bilal",
+      "time": "2026-08-31T19:01:35.384Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-31T07:23:31.010Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-30T20:11:31.128Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-30T07:41:31.101Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-29T08:13:39.617Z"
+    },
+    {
+      "name": "Bilal",
       "time": "2026-08-27T19:29:49.444Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-25T09:27:41.919Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-24T18:41:29.232Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-24T05:52:35.335Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-24T05:32:03.520Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-24T05:07:08.261Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-24T05:04:45.260Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-24T04:38:56.151Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-23T13:55:26.426Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-23T10:41:14.229Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-23T10:35:53.832Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-23T10:28:36.499Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-23T10:22:28.764Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-23T09:51:05.663Z"
+    },
+    {
+      "name": "Saqib",
+      "time": "2026-08-22T08:46:49.481Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-22T08:36:13.745Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-21T16:34:44.535Z"
+    },
+    {
+      "name": "Saif",
+      "time": "2026-08-21T11:36:52.404Z"
+    },
+    {
+      "name": "Saif",
+      "time": "2026-08-21T11:33:39.216Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-21T11:03:38.377Z"
+    },
+    {
+      "name": "Sikander",
+      "time": "2026-08-21T07:35:07.261Z"
+    },
+    {
+      "name": "Aurangzeb",
+      "time": "2026-08-21T07:34:00.431Z"
+    },
+    {
+      "name": "Saif",
+      "time": "2026-08-21T07:27:35.386Z"
+    },
+    {
+      "name": "Saif",
+      "time": "2026-08-21T07:27:35.381Z"
     },
     {
       "name": "Aurangzeb",
@@ -7272,10 +7552,10 @@
     }
   ],
   "activeSessions": {
-    "Sikander": "2026-08-21T07:03:40.234Z",
-    "Saqib": "2026-08-21T05:22:32.736Z",
-    "Aurangzeb": "2026-08-21T07:34:00.432Z",
-    "Bilal": "2026-08-27T19:29:49.452Z",
-    "Saif": "2026-08-21T07:27:35.387Z"
+    "Sikander": "2026-11-06T07:26:21.372Z",
+    "Saqib": "2026-09-24T10:46:48.244Z",
+    "Aurangzeb": "2026-11-10T06:11:26.087Z",
+    "Bilal": "2026-12-13T21:45:51.332Z",
+    "Saif": "2026-09-02T08:11:07.995Z"
   }
 }
